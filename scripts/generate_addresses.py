@@ -12,6 +12,8 @@ import sys
 from datetime import date
 
 
+import utils.transport
+import utils.session
 def load_deployments(path: Path):
     if not path.exists():
         print(f"error: deployments file not found: {path}")
